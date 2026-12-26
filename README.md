@@ -76,7 +76,7 @@ AudioAuthoringTool/
 │  ├── API  
 │  ├── Interface Control Document (ICD) 
 │  ├── Testing Documentation
-│  └── Releaase Notes
+│  └── Release Notes
 
 ### NOTE FOR DOCS:
 * Rust automatically generates class and library Documentation 
