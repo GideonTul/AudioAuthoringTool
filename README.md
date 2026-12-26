@@ -8,7 +8,7 @@ and more complex audio design.
     * The ability to use this tool with any game engine is, perhaps, the highest priority.
 
 2. __Adaptive Audio__
-    * The goal is to allow developers to tie game variables (like player health, speed, or enemy count) to parameters within audio events. For instance, seamless transisions in boss music, e.g. phase 1 to phase 2 music transitions.
+    * The goal is to allow developers to tie game variables (like player health, speed, or enemy count) to parameters within audio events. For instance, seamless transitions in boss music, e.g. phase 1 to phase 2 music transitions.
 
 3. __3D Audio__
     * The goal here is immersion by providing positional audio capabilities.
