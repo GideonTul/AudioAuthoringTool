@@ -2,6 +2,10 @@
 This project aims to provide effective audio middleware that allows for more immersive audio
 and more complex audio design.
 
+## Current Features
+1. __Audio Playing__
+   * Using a CLI you can read and listen to a specified audio file.
+
 ## Primary Feature Goals
 
 1. __Game Engine Portability__
