@@ -50,33 +50,35 @@ on getting Rust setup in your environment. Then just simply clone the repository
 ## ***Project Directory Structure***
 This serves as a guideline of where to place existing and future files within this project.
 
+```text
 AudioAuthoringTool/
-├── Cargo.toml           # workspace manifest
+├── Cargo.toml           # Workspace manifest
 ├── README.md
 ├── LICENSE
 ├── CHANGELOG.md
 │
 ├── crates/
-│   ├── audio-backend/   # library crate
+│   ├── audio-backend/   # Library crate
 │   │   ├── Cargo.toml
 │   │   ├── src/
 │   │   │   └── lib.rs
-│   │   └── tests/       # unit/integration tests
+│   │   └── tests/       # Unit/integration tests
 │   │
-│   └── audio-player/    # binary crate
+│   └── audio-player/    # Binary crate
 │       ├── Cargo.toml
 │       ├── src/
 │       │   └── main.rs
-│       └── tests/       # unit/integration tests
+│       └── tests/       # Unit/integration tests
 │
-├── examples/            # shared examples
-│  ├── standalone-example 
+├── examples/            # Shared examples
+│   └── standalone-example/
 │
-├── docs/                # documentation  
-│  ├── API  
-│  ├── Interface Control Document (ICD) 
-│  ├── Testing Documentation
-│  └── Release Notes
+└── docs/                # Documentation
+    ├── API/
+    ├── Interface Control Document (ICD)/
+    ├── Testing Documentation/
+    └── Release Notes/
+```
 
 ### NOTE FOR DOCS:
 * Rust automatically generates class and library Documentation 
